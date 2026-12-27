@@ -1,0 +1,278 @@
+{
+   "runs" : [
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343432.27301,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798343425.87698,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343426.022,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798343426.02191,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343426.30429,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/00-load.t",
+         "start" : 1798343426.30316,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343426.70521,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/30-basics.t",
+         "start" : 1798343426.64924,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343427.05252,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/edge.t",
+         "start" : 1798343427.04436,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343427.53066,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/edge_cases.t",
+         "start" : 1798343427.38255,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343427.93473,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/eof.t",
+         "start" : 1798343427.9345,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343428.16496,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/eol.t",
+         "start" : 1798343428.16474,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343428.52096,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/extended_tests.t",
+         "start" : 1798343428.42408,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343428.99427,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/function.t",
+         "start" : 1798343428.90243,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343429.913,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/integration.t",
+         "start" : 1798343429.40118,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343429.72347,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798343429.72343,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343429.88781,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "-e",
+         "start" : 1798343429.88778,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343430.29009,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/manifest.t",
+         "start" : 1798343430.2898,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343430.59687,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/mutant_killers.t",
+         "start" : 1798343430.5481,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343430.91793,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/pod-cm.t",
+         "start" : 1798343430.91773,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343431.14645,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/pod-synopsis.t",
+         "start" : 1798343431.14621,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343431.37572,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/pod.t",
+         "start" : 1798343431.3755,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343431.67104,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/security.t",
+         "start" : 1798343431.64323,
+         "version" : 0.07
+      },
+      {
+         "OS" : "linux",
+         "abstract" : "Convert wide characters (Unicode, UTF-8, etc.) into ASCII-safe HTML or XML entities",
+         "dir" : "/home/runner/work/Encode-Wide/Encode-Wide",
+         "finish" : 1798343432.11335,
+         "name" : "Encode-Wide",
+         "perl" : "5.40.5",
+         "run" : "t/unit.t",
+         "start" : 1798343432.02996,
+         "version" : 0.07
+      }
+   ],
+   "summary" : {
+      "Total" : {
+         "branch" : {
+            "covered" : 32,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 32,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 96,
+            "percentage" : 100,
+            "total" : 96
+         },
+         "subroutine" : {
+            "covered" : 9,
+            "percentage" : 100,
+            "total" : 9
+         },
+         "total" : {
+            "covered" : 137,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 137,
+            "uncoverable" : 0
+         }
+      },
+      "blib/lib/Encode/Wide.pm" : {
+         "branch" : {
+            "covered" : 32,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 32,
+            "uncoverable" : 0
+         },
+         "statement" : {
+            "covered" : 96,
+            "percentage" : 100,
+            "total" : 96
+         },
+         "subroutine" : {
+            "covered" : 9,
+            "percentage" : 100,
+            "total" : 9
+         },
+         "total" : {
+            "covered" : 137,
+            "error" : 0,
+            "percentage" : 100,
+            "total" : 137,
+            "uncoverable" : 0
+         }
+      }
+   }
+}
